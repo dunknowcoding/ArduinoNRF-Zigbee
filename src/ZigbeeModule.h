@@ -17,7 +17,7 @@
     1. Drop the host driver in   src/modules/<NAME>/<NAME>Radio.{h,cpp}
     2. Put its device firmware in extras/firmware/<name>/  (source + prebuilt .hex)
     3. Add a one-line forwarder  src/<NAME>Radio.h  ->  the module header
-    4. Add example(s) under      examples/<NAME>_*/
+    4. Add example(s) under      examples/<NAME>_<example>/
     5. If it speaks raw 802.15.4, implement IEEE802154Radio so sketches written
        against the interface work unchanged across modules.
 

@@ -16,7 +16,7 @@
 #ifndef ARDUINONRF_ZIGBEE_H
 #define ARDUINONRF_ZIGBEE_H
 
-#define ARDUINONRF_ZIGBEE_VERSION "0.8.0"
+#define ARDUINONRF_ZIGBEE_VERSION "1.0.1"
 
 #include "ZigbeeModule.h"
 #include "ZigbeeMac.h"
