@@ -254,3 +254,16 @@ The CC2530 transceiver firmware source (SDCC) and prebuilt binary live in
 Apache 2.0 — see [LICENSE](LICENSE). Author: **dunknowcoding** (YouTube:
 *NiusRobotLab*). If you use it in a product, please credit the original author and
 note your changes.
+
+### Identify the CC2530 firmware before testing
+
+| Firmware already on module | Host sketch | First check |
+|---|---|---|
+| Project SDCC raw 802.15.4 firmware | CC2530_Info | Verify the custom protocol response |
+| TI Z-Stack ZNP | CC2530Znp_Info | Check MT ping and firmware version |
+
+Run `bash extras/verify-nrf52.sh` with ArduinoNRF 0.4.3 to build both for
+SuperMini without flashing. Check the module's TXD, RXD, GND and supply
+markings against its schematic before connecting Serial1. A UART timeout
+does not identify the firmware. The ZNP example may form a network after
+the initial query. Use a test network.
